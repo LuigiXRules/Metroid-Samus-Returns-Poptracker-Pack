@@ -20,6 +20,7 @@ Tracker:AddLocations("locations/locations.jsonc")
 Tracker:AddLocations("locations/overview.jsonc")
 
 Tracker:AddItems("items/items.jsonc")
+require("scripts.custom_items.split_progressive")
 Tracker:AddItems("items/options.jsonc")
 Tracker:AddMaps("maps/maps.jsonc")
 

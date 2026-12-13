@@ -30,5 +30,7 @@ ITEM_MAPPING = {
 	[71] = {{"energyreservetank", "toggle"}},
 	[72] = {{"missilereservetank", "toggle"}},
 	[73] = {{"aeionreservetank", "toggle"}},
+	[81] = {{"progressivesuit", "custom"}},
+	[82] = {{"progressivebeam", "custom"}},
 	[91] = {{"metroiddna", "consumable"}}
 }

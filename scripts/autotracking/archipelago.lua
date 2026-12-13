@@ -261,6 +261,10 @@ function onItem(index, item_id, item_name, player_number)
                 else
                     item_obj.Active = true
                 end
+            elseif item_obj.Type == "custom" then
+                if item_code == "progressivesuit" or item_code == "progressivebeam" then
+                    item_obj.ItemState:nextItem()
+                end
             end
         else
             print(string.format("onItem: could not find object for code %s", item_code[1]))
